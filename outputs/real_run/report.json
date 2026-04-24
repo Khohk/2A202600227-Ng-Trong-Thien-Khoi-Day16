@@ -1,0 +1,1256 @@
+{
+  "meta": {
+    "dataset": "hotpot_100.json",
+    "mode": "cerebras",
+    "num_records": 120,
+    "agents": [
+      "react",
+      "reflexion"
+    ]
+  },
+  "summary": {
+    "react": {
+      "count": 60,
+      "em": 0.8167,
+      "avg_attempts": 1,
+      "avg_token_estimate": 952.63,
+      "avg_latency_ms": 3430.18
+    },
+    "reflexion": {
+      "count": 60,
+      "em": 0.9333,
+      "avg_attempts": 1.3,
+      "avg_token_estimate": 1658.13,
+      "avg_latency_ms": 5791.43
+    },
+    "delta_reflexion_minus_react": {
+      "em_abs": 0.1166,
+      "attempts_abs": 0.3,
+      "tokens_abs": 705.5,
+      "latency_abs": 2361.25
+    }
+  },
+  "failure_modes": {
+    "react": {
+      "none": 49,
+      "wrong_final_answer": 11
+    },
+    "reflexion": {
+      "none": 56,
+      "wrong_final_answer": 4
+    },
+    "overall": {
+      "none": 105,
+      "wrong_final_answer": 15
+    }
+  },
+  "examples": [
+    {
+      "qid": "syn_e01",
+      "agent_type": "react",
+      "gold_answer": "Scotland",
+      "predicted_answer": "Scotland",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e02",
+      "agent_type": "react",
+      "gold_answer": "England",
+      "predicted_answer": "England",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e03",
+      "agent_type": "react",
+      "gold_answer": "piano",
+      "predicted_answer": "pianist",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e04",
+      "agent_type": "react",
+      "gold_answer": "Switzerland",
+      "predicted_answer": "Switzerland",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e05",
+      "agent_type": "react",
+      "gold_answer": "British",
+      "predicted_answer": "British",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e06",
+      "agent_type": "react",
+      "gold_answer": "Portsmouth",
+      "predicted_answer": "Portsmouth",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e07",
+      "agent_type": "react",
+      "gold_answer": "Scotland",
+      "predicted_answer": "Scotland",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e08",
+      "agent_type": "react",
+      "gold_answer": "German",
+      "predicted_answer": "German",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e09",
+      "agent_type": "react",
+      "gold_answer": "Netherlands",
+      "predicted_answer": "Netherlands",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e10",
+      "agent_type": "react",
+      "gold_answer": "Spanish",
+      "predicted_answer": "Spanish",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e11",
+      "agent_type": "react",
+      "gold_answer": "Poland",
+      "predicted_answer": "Poland",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e12",
+      "agent_type": "react",
+      "gold_answer": "Italy",
+      "predicted_answer": "Italy",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e13",
+      "agent_type": "react",
+      "gold_answer": "HMS Beagle",
+      "predicted_answer": "HMS Beagle",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e14",
+      "agent_type": "react",
+      "gold_answer": "Canada",
+      "predicted_answer": "Canada",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e15",
+      "agent_type": "react",
+      "gold_answer": "French",
+      "predicted_answer": "French.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e16",
+      "agent_type": "react",
+      "gold_answer": "piano",
+      "predicted_answer": "pianist",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e17",
+      "agent_type": "react",
+      "gold_answer": "chemistry",
+      "predicted_answer": "chemist and physicist",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e18",
+      "agent_type": "react",
+      "gold_answer": "England",
+      "predicted_answer": "England",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e19",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "Violinist",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e20",
+      "agent_type": "react",
+      "gold_answer": "Italy",
+      "predicted_answer": "Italy",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m01",
+      "agent_type": "react",
+      "gold_answer": "Seine",
+      "predicted_answer": "The Seine river.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m02",
+      "agent_type": "react",
+      "gold_answer": "Portuguese",
+      "predicted_answer": "Portuguese",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m03",
+      "agent_type": "react",
+      "gold_answer": "Euro",
+      "predicted_answer": "Euro",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m04",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "Pacific Ocean",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m05",
+      "agent_type": "react",
+      "gold_answer": "Spanish",
+      "predicted_answer": "Spanish",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m06",
+      "agent_type": "react",
+      "gold_answer": "Canberra",
+      "predicted_answer": "Canberra",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m07",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "Romance language",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m08",
+      "agent_type": "react",
+      "gold_answer": "Aegean Sea",
+      "predicted_answer": "Mediterranean Sea",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m09",
+      "agent_type": "react",
+      "gold_answer": "Indian rupee",
+      "predicted_answer": "Indian rupee",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m10",
+      "agent_type": "react",
+      "gold_answer": "Africa",
+      "predicted_answer": "Africa",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m11",
+      "agent_type": "react",
+      "gold_answer": "Moskva River",
+      "predicted_answer": "Moskva River",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m12",
+      "agent_type": "react",
+      "gold_answer": "Khmer",
+      "predicted_answer": "Khmer",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m13",
+      "agent_type": "react",
+      "gold_answer": "Hinduism",
+      "predicted_answer": "Hinduism",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m14",
+      "agent_type": "react",
+      "gold_answer": "Arabic",
+      "predicted_answer": "Modern Standard Arabic",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m15",
+      "agent_type": "react",
+      "gold_answer": "Dodoma",
+      "predicted_answer": "Dodoma",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m16",
+      "agent_type": "react",
+      "gold_answer": "Atlantic Ocean",
+      "predicted_answer": "Atlantic Ocean",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m17",
+      "agent_type": "react",
+      "gold_answer": "Atlantic Ocean",
+      "predicted_answer": "Atlantic Ocean",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m18",
+      "agent_type": "react",
+      "gold_answer": "Mount Everest",
+      "predicted_answer": "Mount Everest",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m19",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "Indo-European",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m20",
+      "agent_type": "react",
+      "gold_answer": "Madrid",
+      "predicted_answer": "Spain",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a8b57f2",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "American.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a8c7595",
+      "agent_type": "react",
+      "gold_answer": "Chief of Protocol",
+      "predicted_answer": "United States ambassador",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a85ea09",
+      "agent_type": "react",
+      "gold_answer": "Animorphs",
+      "predicted_answer": "The Animorphs series.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5adbf0a2",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "Yes.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a8e3ea9",
+      "agent_type": "react",
+      "gold_answer": "Greenwich Village, New York City",
+      "predicted_answer": "Greenwich Village",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5abd9452",
+      "agent_type": "react",
+      "gold_answer": "YG Entertainment",
+      "predicted_answer": "YG Entertainment.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a85b2d9",
+      "agent_type": "react",
+      "gold_answer": "Eenasul Fateh",
+      "predicted_answer": "Eenasul Fateh",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a87ab90",
+      "agent_type": "react",
+      "gold_answer": "3,677 seated",
+      "predicted_answer": "3,677",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a7bbb64",
+      "agent_type": "react",
+      "gold_answer": "Terry Richardson",
+      "predicted_answer": "Annie Morton",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a8db19d",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a716639",
+      "agent_type": "react",
+      "gold_answer": "Kansas Song",
+      "predicted_answer": "Kansas Song",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a877e5d",
+      "agent_type": "react",
+      "gold_answer": "David Weissman",
+      "predicted_answer": "David Weissman",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ab3b0bf",
+      "agent_type": "react",
+      "gold_answer": "1999",
+      "predicted_answer": "1999",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ab56e32",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ab6d092",
+      "agent_type": "react",
+      "gold_answer": "from 1986 to 2013",
+      "predicted_answer": "1986 to 2013",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a75e05c",
+      "agent_type": "react",
+      "gold_answer": "9,984",
+      "predicted_answer": "United States",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ab3e456",
+      "agent_type": "react",
+      "gold_answer": "the North Atlantic Conference",
+      "predicted_answer": "North Atlantic Conference.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ab29c24",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ae0d4c9",
+      "agent_type": "react",
+      "gold_answer": "1969 until 1974",
+      "predicted_answer": "Richard Nixon",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a813372",
+      "agent_type": "react",
+      "gold_answer": "Robert Erskine Childers DSC",
+      "predicted_answer": "Robert Erskine Childers.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e01",
+      "agent_type": "reflexion",
+      "gold_answer": "Scotland",
+      "predicted_answer": "Scotland",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e02",
+      "agent_type": "reflexion",
+      "gold_answer": "England",
+      "predicted_answer": "England",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e03",
+      "agent_type": "reflexion",
+      "gold_answer": "piano",
+      "predicted_answer": "Hop 1: Identify the composer of Swan Lake. \nThe composer of Swan Lake is Pyotr Ilyich Tchaikovsky.\n\nHop 2: Identify the instrument Pyotr Ilyich Tchaikovsky is known for.\nPyotr Ilyich Tchaikovsky is known for being a pianist.\n\nFinal answer: Pianist.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "syn_e04",
+      "agent_type": "reflexion",
+      "gold_answer": "Switzerland",
+      "predicted_answer": "Switzerland",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e05",
+      "agent_type": "reflexion",
+      "gold_answer": "British",
+      "predicted_answer": "British",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e06",
+      "agent_type": "reflexion",
+      "gold_answer": "Portsmouth",
+      "predicted_answer": "Portsmouth",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e07",
+      "agent_type": "reflexion",
+      "gold_answer": "Scotland",
+      "predicted_answer": "Scotland",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e08",
+      "agent_type": "reflexion",
+      "gold_answer": "German",
+      "predicted_answer": "German",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e09",
+      "agent_type": "reflexion",
+      "gold_answer": "Netherlands",
+      "predicted_answer": "Netherlands",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e10",
+      "agent_type": "reflexion",
+      "gold_answer": "Spanish",
+      "predicted_answer": "Spanish",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e11",
+      "agent_type": "reflexion",
+      "gold_answer": "Poland",
+      "predicted_answer": "Poland",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e12",
+      "agent_type": "reflexion",
+      "gold_answer": "Italy",
+      "predicted_answer": "Italy",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e13",
+      "agent_type": "reflexion",
+      "gold_answer": "HMS Beagle",
+      "predicted_answer": "HMS Beagle",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e14",
+      "agent_type": "reflexion",
+      "gold_answer": "Canada",
+      "predicted_answer": "Canada",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e15",
+      "agent_type": "reflexion",
+      "gold_answer": "French",
+      "predicted_answer": "French.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e16",
+      "agent_type": "reflexion",
+      "gold_answer": "piano",
+      "predicted_answer": "Hop 1: Fur Elise is a well-known piano composition by Ludwig van Beethoven.\nHop 2: Beethoven was a German composer and virtuoso pianist.\n \nPianist.",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "syn_e17",
+      "agent_type": "reflexion",
+      "gold_answer": "chemistry",
+      "predicted_answer": "Radiochemistry",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "syn_e18",
+      "agent_type": "reflexion",
+      "gold_answer": "England",
+      "predicted_answer": "England",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e19",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "Violinist",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_e20",
+      "agent_type": "reflexion",
+      "gold_answer": "Italy",
+      "predicted_answer": "Italy",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m01",
+      "agent_type": "reflexion",
+      "gold_answer": "Seine",
+      "predicted_answer": "The Seine river.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m02",
+      "agent_type": "reflexion",
+      "gold_answer": "Portuguese",
+      "predicted_answer": "Portuguese",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m03",
+      "agent_type": "reflexion",
+      "gold_answer": "Euro",
+      "predicted_answer": "Euro",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m04",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "Pacific Ocean",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m05",
+      "agent_type": "reflexion",
+      "gold_answer": "Spanish",
+      "predicted_answer": "Spanish",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m06",
+      "agent_type": "reflexion",
+      "gold_answer": "Canberra",
+      "predicted_answer": "Canberra",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m07",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "Romance language",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m08",
+      "agent_type": "reflexion",
+      "gold_answer": "Aegean Sea",
+      "predicted_answer": "Hop 1: The Acropolis is located in Athens, Greece.\nHop 2: Greece borders the Aegean Sea.\n \nAegean Sea.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "syn_m09",
+      "agent_type": "reflexion",
+      "gold_answer": "Indian rupee",
+      "predicted_answer": "Indian rupee",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m10",
+      "agent_type": "reflexion",
+      "gold_answer": "Africa",
+      "predicted_answer": "Africa",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m11",
+      "agent_type": "reflexion",
+      "gold_answer": "Moskva River",
+      "predicted_answer": "Moskva River",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m12",
+      "agent_type": "reflexion",
+      "gold_answer": "Khmer",
+      "predicted_answer": "Khmer",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m13",
+      "agent_type": "reflexion",
+      "gold_answer": "Hinduism",
+      "predicted_answer": "Hinduism",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m14",
+      "agent_type": "reflexion",
+      "gold_answer": "Arabic",
+      "predicted_answer": "Modern Standard Arabic",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m15",
+      "agent_type": "reflexion",
+      "gold_answer": "Dodoma",
+      "predicted_answer": "Dodoma",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m16",
+      "agent_type": "reflexion",
+      "gold_answer": "Atlantic Ocean",
+      "predicted_answer": "Atlantic Ocean",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m17",
+      "agent_type": "reflexion",
+      "gold_answer": "Atlantic Ocean",
+      "predicted_answer": "Atlantic Ocean",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m18",
+      "agent_type": "reflexion",
+      "gold_answer": "Mount Everest",
+      "predicted_answer": "Mount Everest",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "syn_m19",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "Romance language family.",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "syn_m20",
+      "agent_type": "reflexion",
+      "gold_answer": "Madrid",
+      "predicted_answer": "Hop 1: Identify the country that shares a border with both France and Portugal. \nThe country that shares borders with France to the north and Portugal to the west is Spain.\n\nHop 2: Identify the capital of Spain.\nThe capital of Spain is Madrid.\n\nAnswer: Madrid.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hpq_5a8b57f2",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "American.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a8c7595",
+      "agent_type": "reflexion",
+      "gold_answer": "Chief of Protocol",
+      "predicted_answer": "Hop 1: Identify the woman who portrayed Corliss Archer in the film Kiss and Tell.\nThe woman who portrayed Corliss Archer in the film Kiss and Tell was Shirley Temple.\n\nHop 2: Identify the government position held by Shirley Temple.\nShirley Temple was named United States ambassador to Ghana and to Czechoslovakia.\n\nAnswer: United States ambassador.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hpq_5a85ea09",
+      "agent_type": "reflexion",
+      "gold_answer": "Animorphs",
+      "predicted_answer": "The Animorphs series.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5adbf0a2",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "Hop 1: Identify the location of the Laleli Mosque.\nThe Laleli Mosque is located in Laleli, Fatih, Istanbul, Turkey.\n\nHop 2: Identify the location of the Esma Sultan Mansion.\nThe Esma Sultan Mansion is located in Ortak\u00f6y neighborhood of Istanbul, Turkey.\n\nHop 3: Determine if the neighborhoods are the same.\nLaleli and Ortak\u00f6y are not the same neighborhoods.\n\nAnswer: No",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hpq_5a8e3ea9",
+      "agent_type": "reflexion",
+      "gold_answer": "Greenwich Village, New York City",
+      "predicted_answer": "Greenwich Village",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5abd9452",
+      "agent_type": "reflexion",
+      "gold_answer": "YG Entertainment",
+      "predicted_answer": "YG Entertainment.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a85b2d9",
+      "agent_type": "reflexion",
+      "gold_answer": "Eenasul Fateh",
+      "predicted_answer": "Eenasul Fateh",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a87ab90",
+      "agent_type": "reflexion",
+      "gold_answer": "3,677 seated",
+      "predicted_answer": "3,677",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a7bbb64",
+      "agent_type": "reflexion",
+      "gold_answer": "Terry Richardson",
+      "predicted_answer": "Hop 1: Annie Morton was born on October 8, 1970.\nHop 2: Terry Richardson was born on August 14, 1965.\nAnnie Morton is older.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hpq_5a8db19d",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a716639",
+      "agent_type": "reflexion",
+      "gold_answer": "Kansas Song",
+      "predicted_answer": "Kansas Song",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a877e5d",
+      "agent_type": "reflexion",
+      "gold_answer": "David Weissman",
+      "predicted_answer": "David Weissman",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ab3b0bf",
+      "agent_type": "reflexion",
+      "gold_answer": "1999",
+      "predicted_answer": "1999",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ab56e32",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ab6d092",
+      "agent_type": "reflexion",
+      "gold_answer": "from 1986 to 2013",
+      "predicted_answer": "1986 to 2013",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5a75e05c",
+      "agent_type": "reflexion",
+      "gold_answer": "9,984",
+      "predicted_answer": "Hop 1: Identify the country where Brown State Fishing Lake is located.\nBrown State Fishing Lake is located in the United States.\n\nHop 2: Find the population figure of the United States.\nAccording to the United States Census Bureau, the estimated population of the United States as of 2020 is approximately 331,449,281.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hpq_5ab3e456",
+      "agent_type": "reflexion",
+      "gold_answer": "the North Atlantic Conference",
+      "predicted_answer": "North Atlantic Conference.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ab29c24",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hpq_5ae0d4c9",
+      "agent_type": "reflexion",
+      "gold_answer": "1969 until 1974",
+      "predicted_answer": "The administration of Richard Nixon (1969-1974)",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hpq_5a813372",
+      "agent_type": "reflexion",
+      "gold_answer": "Robert Erskine Childers DSC",
+      "predicted_answer": "Robert Erskine Childers.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    }
+  ],
+  "extensions": [
+    "structured_evaluator",
+    "reflection_memory",
+    "benchmark_report_json",
+    "mock_mode_for_autograding"
+  ],
+  "discussion": "Reflexion helps when the first attempt stops after the first hop or drifts to a wrong second-hop entity. The tradeoff is higher attempts, token cost, and latency. In a real report, students should explain when the reflection memory was useful, which failure modes remained, and whether evaluator quality limited gains."
+}
